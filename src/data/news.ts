@@ -2,6 +2,44 @@ import type { NewsItem } from "@/types/content";
 
 export const news: NewsItem[] = [
   {
+    slug: "beute-taschen-und-hehler",
+    title: "Beute-Taschen und Hehler: So wird aus Diebesgut Geld",
+    excerpt: "Bei Überfällen landet die Beute erst in einer Tasche – Geld gibt es dafür aber erst beim Hehler. Die Grundlagen, einfach erklärt.",
+    publishedAt: "2026-11-29",
+    status: "verifiziert",
+    sources: [
+      { label: "Shacknews: How stash bags work", url: "https://www.shacknews.com/article/151417/how-stash-bags-work-gta6" },
+      { label: "PowerPyx: Stash bags and partner", url: "https://www.powerpyx.com/?p=370482" },
+      { label: "All Things How: Trunk storage", url: "https://allthings.how/gta-6-trunk-storage-how-weapons-and-clothes-help-you-escape-the-cops/" },
+      { label: "KeenGamer: How to fence stolen goods", url: "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/" },
+    ],
+    blocks: [
+      { type: "p", text: "Bei einem Überfall in GTA 6 bekommst du nicht sofort Bargeld. Die Beute landet zuerst in einer Tasche. So geht es danach weiter." },
+      { type: "h2", id: "tasche", text: "Die Beute-Tasche" },
+      {
+        type: "ul",
+        items: [
+          "Was du bei einem Überfall stiehlst – zum Beispiel Schmuck, Drogen oder markierte Geldscheine –, sammelt sich in einer Tasche, die deine Figur trägt.",
+          "Laut einer Anleitung kann dir dein Partner Taschen abnehmen. Waffen und Ausrüstung kann man dagegen nicht weitergeben: Jede Figur hat ihr eigenes Inventar, also ihre eigenen Sachen.",
+          "Wie viele Taschen eine Figur tragen kann, beschreiben die Guides unterschiedlich. Laut einer Anleitung belegt eine zweite Tasche eine Hand – dann kannst du schlechter schießen.",
+        ],
+      },
+      { type: "h2", id: "kofferraum", text: "Taschen im Kofferraum" },
+      { type: "p", text: "Beute-Taschen kannst du im Kofferraum verstauen. Wie viele hineinpassen, hängt vom Fahrzeug ab: In manche Autos passen nur wenige, in andere deutlich mehr." },
+      { type: "h2", id: "hehler", text: "Verkaufen beim Hehler" },
+      { type: "p", text: "Ein Hehler (englisch „Fence“) kauft gestohlene Ware an. Erst bei ihm wird deine Beute zu Geld – vorher ist sie nichts wert." },
+      {
+        type: "ul",
+        items: [
+          "Am Anfang verkaufst du die Beute laut einer Anleitung über die Lagerräume von Brian oder Donnie.",
+          "Später kaufen verschiedene Figuren in Leonida Beute an. Jede zahlt für unterschiedliche Waren unterschiedlich viel – vergleichen lohnt sich.",
+          "Willst du noch nicht verkaufen, kannst du die Beute laut einer Anleitung in einem Lager abstellen, sobald du eins freigeschaltet hast.",
+        ],
+      },
+      { type: "note", tone: "info", title: "Gut zu wissen", text: "Markierte Geldscheine sind Scheine, die die Polizei wiedererkennen kann. Du gibst sie deshalb nicht einfach aus, sondern bringst sie ebenfalls zum Hehler." },
+    ],
+  },
+  {
     slug: "speichern-schlafen-unterschlupf",
     title: "Speichern, schlafen, Unterschlupf: So funktioniert’s in GTA 6",
     excerpt: "Du kannst fast überall speichern, im Bett die Zeit vorspulen und im Unterschlupf Autos abstellen. Die wichtigsten Grundlagen – einfach erklärt.",
