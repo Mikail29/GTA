@@ -102,6 +102,16 @@ export const mapLocations: MapLocation[] = [
     y: 833,
     href: "/waffen#laeden",
   },
+  {
+    id: "mission-veteran-hunted",
+    title: "Brets Jagd-Geschäft",
+    category: "mission",
+    description: "Hier startet die Nebenmission „Veteran Hunted“: Bret Vogel bringt Jason das Jagen bei. Lage auf unserer Karte ungefähr – in der Nähe von Mount Kalaga.",
+    status: "unbestaetigt",
+    x: 640,
+    y: 305,
+    href: "/missionen/veteran-hunted",
+  },
 ];
 
 export const mapCategoryMeta: Record<MapCategory, { label: string; color: string }> = {

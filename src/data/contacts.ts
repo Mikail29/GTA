@@ -137,6 +137,16 @@ export const contacts: Contact[] = [
     source: { label: "MeowDB: Andy", url: "https://meowdb.com/gta6/npcs/andy" },
   },
   {
+    slug: "bret-vogel",
+    name: "Bret Vogel",
+    category: "auftraggeber",
+    helpsWith: "Betreibt ein Jagd-Geschäft in der Nähe von Mount Kalaga. In „Veteran Hunted“ zeigt er Jason, wie das Jagen geht. Danach hat er weitere Jagdaufträge für ihn.",
+    location: "Sein Jagd-Geschäft bei Mount Kalaga – in Kapitel 2 meldet er sich per Nachricht",
+    mapLocationId: "mission-veteran-hunted",
+    status: "verifiziert",
+    source: { label: "GTA Base: Veteran Hunted", url: "https://www.gtabase.com/gta-6/strangers/veteran-hunted" },
+  },
+  {
     slug: "kirk-skunk-ape",
     name: "Kirk (Skunk-Ape-Jäger)",
     category: "auftraggeber",
