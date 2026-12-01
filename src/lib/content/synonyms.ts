@@ -67,6 +67,8 @@ export const synonymGroups: string[][] = [
   ["kleidung", "klamotten", "outfit", "anziehen", "clothes"],
   ["hirsch", "reh", "deer"],
   ["fernglas", "binoculars"],
+  ["tasche", "bag"],
+  ["motel", "hotel"],
   ["rum", "spirituosen", "schnaps", "getranke"],
   ["gefangnis", "knast", "haft", "hamlet correctional", "freilassung"],
   ["verkaufszahlen", "verkauft", "verkaufe", "rekord", "umsatz", "sales"],

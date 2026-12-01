@@ -15,7 +15,13 @@ Die echten Zahlen stehen bei Netlify unter Team settings → Billing → Usage (
 - 19.11.: Neubau (zweiter heute, auf ausdrücklichen Wunsch des Betreibers): 21 Symbole (Anzeige, Fahndung, Kampf), eigene Skizze von Leonida mit den 6 Regionen, erste Mission „Gone Fishing“, Release-News, Zurück-Knopf überall → Stand geschätzt 13 (ca. 195 Credits + Besucher). Ab jetzt nur noch nach Rücksprache mit dem Betreiber.
 - 19.11.: Neubau (dritter heute, auf ausdrücklichen Wunsch des Betreibers „sehr echt nachbauen“): Symbole als eigene Zeichnungen im Spiel-Look, eigene Leonida-Karte aus gemeinfreien Natural-Earth-Daten, Missionen Prolog, Gear Up, Lab Fees → Stand geschätzt 14 (ca. 210 Credits + Besucher). Im November nur noch nach Rücksprache.
 
+## Dezember 2026
+- 01.12.: Neubau (am 29. und 30.11. angekündigt, kein Einspruch des Betreibers): alle 14 wartenden Updates vom 19.–30.11. (Liste unten) plus Tagesupdate 01.12. (Mission „What's in the Bag?“, neue Suchbegriffe) → Stand 1 von 12 (ca. 15 Credits + Besucher)
+
 ## Wartet auf den nächsten Neubau (schon im Code, noch nicht online)
+- zurzeit nichts
+
+## Mit dem Neubau am 01.12. online gegangen
 - 19.11.: Quellen auf der Website ausgeblendet (Symbole, Personen, Missionen, News, Karte) – Wunsch des Betreibers; Quellen bleiben intern in den Daten. Mit [skip netlify] hochgeladen, geht beim nächsten Neubau online (oder sofort per Netlify „Trigger deploy“).
 - 19.11.: Prüfung der ganzen Seite: Beispiel-Geheimnisse entfernt (ehrlicher Hinweis statt Demo-Einträgen), doppelte Logo-IDs behoben, 404-Seite mit eigenem Titel, Überschriften-Reihenfolge für Screenreader, Beispiel-Fragen nur noch ohne Datenbank, zwei veraltete Texte angepasst. Mit [skip netlify] hochgeladen.
 - 20.11.: Tagesupdate: 7 neue Personen (Brian Heder, Cal Hampton, Boobie Ike, Dre'Quan Priest, Real Dimez, Raul Bautista, Mechaniker Joey), neue Mission „Just a Scratch“, Tipp zu „Lab Fees“, neue Suchbegriffe. Mit [skip netlify] hochgeladen.

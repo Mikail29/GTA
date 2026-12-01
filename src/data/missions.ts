@@ -422,7 +422,7 @@ export const missions: Mission[] = [
       "Laut den Guides ist der Kampf sehr schwer, weil viele Gegner kommen. Nutze so oft wie möglich den Fokus: Beim Zielen läuft die Zeit dann kurz langsamer. Dabei leert sich die Fokus-Leiste in deiner Anzeige.",
       "Laut den Guides ist Jasons altes Haus in Key Lento danach nicht mehr dein Zuhause.",
     ],
-    related: ["home-sweet-home", "tourist-trap"],
+    related: ["home-sweet-home", "whats-in-the-bag", "tourist-trap"],
     publishedAt: "2026-11-28",
     sources: [
       { label: "Video Games Chronicle: Discharge Time Walkthrough", url: "https://www.videogameschronicle.com/guide/gta-6-discharge-time-mission-walkthrough/" },
@@ -458,6 +458,31 @@ export const missions: Mission[] = [
       { label: "PowerPyx: Get Lucia's Clothes", url: "https://www.powerpyx.com/?p=369734" },
       { label: "GTA Base: Get Lucia's Clothes", url: "https://www.gtabase.com/gta-6/missions/get-lucias-clothes" },
       { label: "MeowDB: Andy", url: "https://meowdb.com/gta6/npcs/andy" },
+    ],
+  },
+  {
+    slug: "whats-in-the-bag",
+    title: "What's in the Bag?",
+    excerpt: "Der Start von Kapitel 2: Jason und Lucia sind nach der Flucht untergetaucht – und schauen endlich nach, was in der Tasche steckt.",
+    category: "hauptstory",
+    difficulty: "leicht",
+    status: "verifiziert",
+    spoiler: "stark",
+    requirements: ["Startet automatisch nach „Discharge Time“", "Erste Mission von Kapitel 2"],
+    steps: [
+      { title: "Im Motel", text: "Nach ihrer Flucht wachen Jason und Lucia am nächsten Morgen in einem Motel auf." },
+      { title: "Der Blick in die Tasche", text: "Zum ersten Mal schauen die beiden nach, was in der Tasche steckt. Die Mission ist fast nur eine Zwischenszene – du musst kaum etwas tun." },
+    ],
+    tips: [
+      "Lehn dich zurück: Laut den Guides ist das eine der kürzesten Missionen im ganzen Spiel.",
+      "Was genau in der Tasche ist, verraten wir hier bewusst nicht.",
+    ],
+    related: ["discharge-time", "tourist-trap"],
+    publishedAt: "2026-12-01",
+    sources: [
+      { label: "Video Games Chronicle: What's in the Bag? Walkthrough", url: "https://www.videogameschronicle.com/guide/gta-6-whats-in-the-bag-walkthrough/" },
+      { label: "PowerPyx: What's in the Bag?", url: "https://www.powerpyx.com/?p=369753" },
+      { label: "GTA Base: What's in the Bag?", url: "https://www.gtabase.com/gta-6/missions/whats-in-the-bag" },
     ],
   },
   {
