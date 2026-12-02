@@ -19,7 +19,7 @@ Die echten Zahlen stehen bei Netlify unter Team settings → Billing → Usage (
 - 01.12.: Neubau (am 29. und 30.11. angekündigt, kein Einspruch des Betreibers): alle 14 wartenden Updates vom 19.–30.11. (Liste unten) plus Tagesupdate 01.12. (Mission „What's in the Bag?“, neue Suchbegriffe) → Stand 1 von 12 (ca. 15 Credits + Besucher)
 
 ## Wartet auf den nächsten Neubau (schon im Code, noch nicht online)
-- zurzeit nichts
+- 02.12.: Tagesupdate: Missionen „Just Moved In“ und „Girl's Trip“ (Kapitel 2, starke Spoiler), Kontakt Vicki, neue Suchbegriffe. Mit [skip netlify] hochgeladen.
 
 ## Mit dem Neubau am 01.12. online gegangen
 - 19.11.: Quellen auf der Website ausgeblendet (Symbole, Personen, Missionen, News, Karte) – Wunsch des Betreibers; Quellen bleiben intern in den Daten. Mit [skip netlify] hochgeladen, geht beim nächsten Neubau online (oder sofort per Netlify „Trigger deploy“).

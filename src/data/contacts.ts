@@ -137,6 +137,15 @@ export const contacts: Contact[] = [
     source: { label: "MeowDB: Andy", url: "https://meowdb.com/gta6/npcs/andy" },
   },
   {
+    slug: "vicki",
+    name: "Vicki",
+    category: "bekannte",
+    helpsWith: "Wohnt im Motel in Zimmer 10 und arbeitet im Club „Delights“. In der Mission „Girl's Trip“ hilft sie Lucia bei einer schwierigen Besorgung.",
+    location: "Motel in Port Gellhorn, Zimmer 10 – in Kapitel 2",
+    status: "verifiziert",
+    source: { label: "GTA Base: Girl's Trip", url: "https://www.gtabase.com/gta-6/missions/girls-trip" },
+  },
+  {
     slug: "bret-vogel",
     name: "Bret Vogel",
     category: "auftraggeber",
